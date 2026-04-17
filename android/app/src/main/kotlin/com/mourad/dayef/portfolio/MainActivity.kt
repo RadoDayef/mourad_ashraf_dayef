@@ -1,4 +1,4 @@
-package com.example.mourad_ashraf_dayef
+package com.mourad.dayef.portfolio
 
 import io.flutter.embedding.android.FlutterActivity
 

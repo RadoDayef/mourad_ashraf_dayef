@@ -1,0 +1,3 @@
+class ConstantFonts {
+  ConstantFonts._();
+}

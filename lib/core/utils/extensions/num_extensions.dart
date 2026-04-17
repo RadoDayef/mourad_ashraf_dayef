@@ -1,0 +1,1 @@
+extension NumExtensions on num {}
