@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "143244245441",
+    "project_id": "mourad-ashraf-dayef",
+    "storage_bucket": "mourad-ashraf-dayef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143244245441:android:6cb080abf63d759dc6d740",
+        "android_client_info": {
+          "package_name": "com.mourad.dayef.portfolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACx9uT6CZv2zlGKkOxeINF-o999nK9hhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

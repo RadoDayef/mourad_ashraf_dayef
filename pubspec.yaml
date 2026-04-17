@@ -18,6 +18,8 @@ dependencies:
   flutter_navkit: ^2.0.2
   cupertino_icons: ^1.0.8
   freezed_annotation: ^2.4.4
+  firebase_core: ^4.7.0
+  cloud_firestore: ^6.3.0
 
 dev_dependencies:
   flutter_test:
