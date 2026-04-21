@@ -1,1 +1,39 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"mourad-ashraf-dayef","appId":"1:143244245441:android:6cb080abf63d759dc6d740","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"mourad-ashraf-dayef","configurations":{"android":"1:143244245441:android:6cb080abf63d759dc6d740","ios":"1:143244245441:ios:8ba33c18b567155fc6d740","macos":"1:143244245441:ios:c1ce5a6d8ff8cb43c6d740","web":"1:143244245441:web:8da24b4d80f1ec76c6d740","windows":"1:143244245441:web:4e28de4a66dd3290c6d740"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mourad-ashraf-dayef",
+          "appId": "1:143244245441:android:6cb080abf63d759dc6d740",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mourad-ashraf-dayef",
+          "configurations": {
+            "android": "1:143244245441:android:6cb080abf63d759dc6d740",
+            "ios": "1:143244245441:ios:8ba33c18b567155fc6d740",
+            "macos": "1:143244245441:ios:c1ce5a6d8ff8cb43c6d740",
+            "web": "1:143244245441:web:8da24b4d80f1ec76c6d740",
+            "windows": "1:143244245441:web:4e28de4a66dd3290c6d740"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

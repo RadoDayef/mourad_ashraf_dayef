@@ -1,8 +1,9 @@
 import 'package:get_it/get_it.dart';
-import 'package:mourad_ashraf_dayef/features/about/data/about_repo.dart';
-import 'package:mourad_ashraf_dayef/features/about/logic/about_cubit/about_cubit.dart';
 import 'package:mourad_ashraf_dayef/features/home/data/home_repo.dart';
+import 'package:mourad_ashraf_dayef/features/home/logic/home_animation_cubit/home_animation_cubit.dart';
 import 'package:mourad_ashraf_dayef/features/home/logic/home_cubit/home_cubit.dart';
+import 'package:mourad_ashraf_dayef/features/view_more/data/view_more_repo.dart';
+import 'package:mourad_ashraf_dayef/features/view_more/logic/view_more_cubit/view_more_cubit.dart';
 
 class DependencyInjection {
   DependencyInjection._();
@@ -12,10 +13,11 @@ class DependencyInjection {
   static Future<void> init() async {
     /// Repos
     getIt.registerLazySingleton<HomeRepo>(() => HomeRepo());
-    getIt.registerLazySingleton<AboutRepo>(() => AboutRepo());
+    getIt.registerLazySingleton<ViewMoreRepo>(() => ViewMoreRepo());
 
     /// Cubits
+    getIt.registerFactory(() => HomeAnimationCubit());
     getIt.registerFactory(() => HomeCubit(getIt<HomeRepo>()));
-    getIt.registerFactory(() => AboutCubit(getIt<AboutRepo>()));
+    getIt.registerFactory(() => ViewMoreCubit(getIt<ViewMoreRepo>()));
   }
 }
